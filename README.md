@@ -1,5 +1,7 @@
 # 🌟 MehrNur — Inklyuziv ta'lim platformasi
 
+**Jonli demo:** <https://muxammadova1013.github.io/mehrnur/>
+
 Bolalar uchun logopedik talaffuz mashqlari. So'zlar mavzularga bo'lingan, har bir mashqda emoji, bo'g'inlarga bo'linish va tovush uchun maslahat beriladi. Muvaffaqiyatli talaffuz uchun yulduzchalar yig'iladi.
 
 ## Imkoniyatlar
