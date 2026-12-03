@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="MehrNur — tanlangan mavzu bo'yicha talaffuz mashqi">
+    <title>Mashq — MehrNur</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌟</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+    <header class="topbar">
+        <a class="brand" href="index.html">🌟 MehrNur</a>
+        <nav class="nav" aria-label="Asosiy navigatsiya">
+            <a href="index.html">📚 Mavzular</a>
+            <a href="yutuqlar.html">🏆 Yutuqlarim</a>
+            <span id="stars" class="stars-badge" aria-live="polite">⭐ 0</span>
+        </nav>
+    </header>
+
+    <main class="card">
+        <div class="practice-head">
+            <a class="back-link" href="index.html">← Mavzular</a>
+            <h1 id="topic-title" class="practice-title">Mashq</h1>
+            <span class="back-link" aria-hidden="true">🌟</span>
+        </div>
+
+        <div class="statusbar">
+            <span id="progress">So‘z: –/–</span>
+        </div>
+
+        <div id="error" class="alert" role="alert" hidden>
+            <span id="error-text"></span>
+            <div class="controls">
+                <a class="btn btn-next btn-small" href="index.html">📚 Mavzularga qaytish</a>
+                <button id="retry" class="btn btn-danger btn-small" type="button">🔄 Qayta urinish</button>
+            </div>
+        </div>
+
+        <div id="loading" class="loading">⏳ Mashq yuklanmoqda...</div>
+
+        <section id="exercise" hidden>
+            <div id="word-emoji" class="word-emoji" aria-hidden="true"></div>
+            <div id="word" class="word-box">…</div>
+            <div id="syllables" class="syllable"></div>
+            <div id="hint" class="hint"></div>
+
+            <div class="controls">
+                <button id="btn-listen" class="btn btn-hear" type="button" onclick="speakWord()">🔊 Eshitish</button>
+                <button id="btn-check" class="btn btn-speak" type="button" onclick="listenChild()">🎤 Talaffuzni tekshirish</button>
+                <button id="btn-next" class="btn btn-next" type="button" onclick="nextExercise()">➡️ Keyingi so‘z</button>
+            </div>
+
+            <div id="feedback" class="feedback" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer class="footer">MehrNur — har bir bola uchun qulay ta’lim 🌱</footer>
+</div>
+
+<script src="js/shared.js"></script>
+<script src="js/mashq.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="MehrNur — o'rganilgan so'zlar va yulduzchalar statistikasi">
+    <title>Yutuqlarim — MehrNur</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌟</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+    <header class="topbar">
+        <a class="brand" href="index.html">🌟 MehrNur</a>
+        <nav class="nav" aria-label="Asosiy navigatsiya">
+            <a href="index.html">📚 Mavzular</a>
+            <a href="yutuqlar.html">🏆 Yutuqlarim</a>
+            <span id="stars" class="stars-badge" aria-live="polite">⭐ 0</span>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>🏆 Yutuqlarim</h1>
+            <p>Har bir o‘rganilgan so‘z — katta g‘alaba!</p>
+        </section>
+
+        <section class="total-card" aria-live="polite">
+            <div id="total-stars" class="total-stars">⭐ 0</div>
+            <p id="total-learned">0 ta so‘z o‘rganildi</p>
+            <div id="total-progress"></div>
+        </section>
+
+        <div id="error" class="alert" role="alert" hidden>
+            <span id="error-text">Natijalarni yuklab bo‘lmadi. Internet aloqasini yoki backend ishlayotganini tekshiring.</span>
+            <button id="retry" class="btn btn-danger btn-small" type="button">🔄 Qayta urinish</button>
+        </div>
+
+        <div id="loading" class="loading">⏳ Natijalar yuklanmoqda...</div>
+
+        <section id="list" class="achievement-list" aria-label="Mavzular bo'yicha natijalar"></section>
+
+        <div class="actions">
+            <a class="btn btn-next" href="index.html">🚀 Mashqni boshlash</a>
+            <button id="reset" class="btn btn-danger" type="button">🧹 Natijalarni tozalash</button>
+        </div>
+    </main>
+
+    <footer class="footer">MehrNur — har bir bola uchun qulay ta’lim 🌱</footer>
+</div>
+
+<script src="js/shared.js"></script>
+<script src="js/yutuqlar.js"></script>
+</body>
+</html>

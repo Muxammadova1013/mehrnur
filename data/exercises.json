@@ -1,0 +1,187 @@
+{
+  "topics": [
+    {
+      "id": "oziq-ovqat",
+      "name": "Oziq-ovqat",
+      "emoji": "🍎",
+      "color": "#f97316",
+      "exercises": [
+        {"word": "OLMA", "syllables": "OL - MA", "emoji": "🍎", "hint": "Og'zingizni katta ochib, 'O' tovushini aniq ayting."},
+        {"word": "NON", "syllables": "NON", "emoji": "🍞", "hint": "'N' tovushini til uchini tishlarga yaqinlashtirib ayting."},
+        {"word": "SUT", "syllables": "SUT", "emoji": "🥛", "hint": "'S' tovushini ingichka qilib, havo chiqarib ayting."},
+        {"word": "GURUCH", "syllables": "GU - RUCH", "emoji": "🍚", "hint": "'CH' tovushini qisqa va aniq ayting."},
+        {"word": "SABZI", "syllables": "SAB - ZI", "emoji": "🥕", "hint": "'Z' tovushini asalaridek vizillatib ayting."},
+        {"word": "QOVUN", "syllables": "QO - VUN", "emoji": "🍈", "hint": "'Q' tovushini tomog'ning orqasidan chiqarib ayting."},
+        {"word": "TUXUM", "syllables": "TU - XUM", "emoji": "🥚", "hint": "'X' tovushini issiq havo bilan ayting."},
+        {"word": "UZUM", "syllables": "U - ZUM", "emoji": "🍇", "hint": "Lablarni oldinga cho'zib, 'U' tovushini ayting."},
+        {"word": "ASAL", "syllables": "A - SAL", "emoji": "🍯", "hint": "'A' tovushini keng ochib, aniq ayting."},
+        {"word": "SHAKAR", "syllables": "SHA - KAR", "emoji": "🍬", "hint": "'SH' tovushini lablarni oldinga cho'zib ayting."}
+      ]
+    },
+    {
+      "id": "hayvonlar",
+      "name": "Hayvonlar",
+      "emoji": "🦁",
+      "color": "#eab308",
+      "exercises": [
+        {"word": "ARSLON", "syllables": "ARS - LON", "emoji": "🦁", "hint": "'R' tovushini til uchini tebratib ayting."},
+        {"word": "FIL", "syllables": "FIL", "emoji": "🐘", "hint": "'F' tovushini pastki labni tishlarga tekkizib ayting."},
+        {"word": "QUYON", "syllables": "QU - YON", "emoji": "🐇", "hint": "'QU' bo'g'inida lablarni dumaloq qiling."},
+        {"word": "TULKI", "syllables": "TUL - KI", "emoji": "🦊", "hint": "'K' tovushini til orqasidan chiqarib ayting."},
+        {"word": "AYIQ", "syllables": "A - YIQ", "emoji": "🐻", "hint": "'Y' tovushini til o'rtasini tanglayga yaqinlashtirib ayting."},
+        {"word": "MUSHUK", "syllables": "MU - SHUK", "emoji": "🐱", "hint": "'SH' tovushini cho'zib, mushuk kabi ayting."},
+        {"word": "BALIQ", "syllables": "BA - LIQ", "emoji": "🐟", "hint": "So'z oxiridagi 'Q' tovushini aniq ayting."},
+        {"word": "YILON", "syllables": "YI - LON", "emoji": "🐍", "hint": "'YI' bo'g'inini cho'zib, ilon kabi ayting."},
+        {"word": "QURBAQA", "syllables": "QUR - BA - QA", "emoji": "🐸", "hint": "'QUR' bo'g'inida 'R' tovushini tebrating."},
+        {"word": "TUYA", "syllables": "TU - YA", "emoji": "🐫", "hint": "'TU' bo'g'inida lablarni cho'zib ayting."}
+      ]
+    },
+    {
+      "id": "oila",
+      "name": "Oila",
+      "emoji": "👨‍👩‍👧‍👦",
+      "color": "#ec4899",
+      "exercises": [
+        {"word": "ONA", "syllables": "O - NA", "emoji": "👩", "hint": "'O' tovushini yumaloq lablar bilan ayting."},
+        {"word": "OTA", "syllables": "O - TA", "emoji": "👨", "hint": "'T' tovushini til uchini tishga tekkizib ayting."},
+        {"word": "BUVI", "syllables": "BU - VI", "emoji": "👵", "hint": "'V' tovushini lab bilan, tishlab ayting."},
+        {"word": "BOBO", "syllables": "BO - BO", "emoji": "👴", "hint": "Ikkala bo'g'inni ham bir xil, aniq ayting."},
+        {"word": "AKA", "syllables": "A - KA", "emoji": "🧑", "hint": "'K' tovushini qattiq va aniq ayting."},
+        {"word": "UKA", "syllables": "U - KA", "emoji": "🧒", "hint": "'U' tovushida lablarni oldinga cho'zing."},
+        {"word": "OPA", "syllables": "O - PA", "emoji": "👧", "hint": "'P' tovushini lablarni bir-biriga urib ayting."},
+        {"word": "SINGIL", "syllables": "SIN - GIL", "emoji": "👩", "hint": "'NG' tovushini burun orqali ayting."},
+        {"word": "O'G'IL", "syllables": "O' - G'IL", "emoji": "👦", "hint": "'G'' tovushini tomog'dan yumshoq chiqaring."},
+        {"word": "QIZ", "syllables": "QIZ", "emoji": "👧", "hint": "Qisqa so'z: 'Q' tovushini aniq ayting va 'Z' bilan tugating."}
+      ]
+    },
+    {
+      "id": "uy-jihozlari",
+      "name": "Uy jihozlari",
+      "emoji": "🏠",
+      "color": "#06b6d4",
+      "exercises": [
+        {"word": "UY", "syllables": "UY", "emoji": "🏠", "hint": "'UY' so'zida lablarni oldinga cho'zib ayting."},
+        {"word": "ESHIK", "syllables": "E - SHIK", "emoji": "🚪", "hint": "'SH' tovushini yumshoq va cho'zib ayting."},
+        {"word": "DERAZA", "syllables": "DE - RA - ZA", "emoji": "🪟", "hint": "'R' tovushini har bir bo'g'inda tebrating."},
+        {"word": "STOL", "syllables": "STOL", "emoji": "🍽️", "hint": "Boshida 'S' va 'T' tovushlarini birga ayting."},
+        {"word": "STUL", "syllables": "STUL", "emoji": "🪑", "hint": "'ST' tovushlarini bir nafasda ayting."},
+        {"word": "KROVAT", "syllables": "KRO - VAT", "emoji": "🛏️", "hint": "'KRO' bo'g'inida 'R' tovushini tebrating."},
+        {"word": "OYNA", "syllables": "OY - NA", "emoji": "🪞", "hint": "'OY' bo'g'inida lablarni dumaloq qiling."},
+        {"word": "GILAM", "syllables": "GI - LAM", "emoji": "🧶", "hint": "'G' tovushini yumshoq, tomog'dan ayting."},
+        {"word": "CHOYNAK", "syllables": "CHOY - NAK", "emoji": "🫖", "hint": "'CH' tovushini qisqa va aniq ayting."},
+        {"word": "QOSHIQ", "syllables": "QO - SHIQ", "emoji": "🥄", "hint": "'SH' va 'Q' tovushlarini aniq ayting."}
+      ]
+    },
+    {
+      "id": "tabiat",
+      "name": "Tabiat",
+      "emoji": "🌳",
+      "color": "#22c55e",
+      "exercises": [
+        {"word": "QUYOSH", "syllables": "QU - YOSH", "emoji": "☀️", "hint": "'QU' bo'g'inida lablarni yumaloq qiling."},
+        {"word": "OY", "syllables": "OY", "emoji": "🌙", "hint": "Lablarni dumaloq qilib, 'OY' deb ayting."},
+        {"word": "YULDUZ", "syllables": "YUL - DUZ", "emoji": "⭐", "hint": "'YUL' bo'g'inida 'L' tovushini aniq ayting."},
+        {"word": "BULUT", "syllables": "BU - LUT", "emoji": "☁️", "hint": "'B' va 'L' tovushlarini tiniq ayting."},
+        {"word": "YOMG'IR", "syllables": "YOM - G'IR", "emoji": "🌧️", "hint": "'G'' tovushini tomog'dan yumshoq chiqaring."},
+        {"word": "QOR", "syllables": "QOR", "emoji": "❄️", "hint": "'QOR' so'zida 'R' tovushini tebrating."},
+        {"word": "DARAXT", "syllables": "DA - RAXT", "emoji": "🌳", "hint": "'XT' tovushlarini birga, qisqa ayting."},
+        {"word": "GUL", "syllables": "GUL", "emoji": "🌸", "hint": "'G' tovushini tomog'dan yumshoq ayting."},
+        {"word": "DARYO", "syllables": "DAR - YO", "emoji": "🏞️", "hint": "'YO' bo'g'inida 'Y' tovushini yumshoq ayting."},
+        {"word": "TOG'", "syllables": "TOG'", "emoji": "⛰️", "hint": "Oxiridagi 'G'' tovushini yumshoq ayting."}
+      ]
+    },
+    {
+      "id": "tana-azolari",
+      "name": "Tana a'zolari",
+      "emoji": "🧒",
+      "color": "#8b5cf6",
+      "exercises": [
+        {"word": "BOSH", "syllables": "BOSH", "emoji": "🧠", "hint": "'SH' tovushini cho'zib ayting."},
+        {"word": "KO'Z", "syllables": "KO'Z", "emoji": "👁️", "hint": "'O'' tovushida lablarni dumaloq qiling."},
+        {"word": "QULOQ", "syllables": "QU - LOQ", "emoji": "👂", "hint": "'QU' va 'Q' tovushlarini aniq ayting."},
+        {"word": "BURUN", "syllables": "BU - RUN", "emoji": "👃", "hint": "'R' tovushini til uchini tebratib ayting."},
+        {"word": "OG'IZ", "syllables": "O - G'IZ", "emoji": "👄", "hint": "'G'' tovushini tomog'dan chiqaring."},
+        {"word": "TIL", "syllables": "TIL", "emoji": "👅", "hint": "'T' va 'L' tovushlarini aniq ayting."},
+        {"word": "TISH", "syllables": "TISH", "emoji": "🦷", "hint": "'T' tovushini til uchini tishga tekkizib ayting."},
+        {"word": "QO'L", "syllables": "QO'L", "emoji": "✋", "hint": "'Q' tovushini tomog' orqasidan chiqaring."},
+        {"word": "OYOQ", "syllables": "O - YOQ", "emoji": "🦶", "hint": "'YO' bo'g'inini yumshoq ayting."},
+        {"word": "YURAK", "syllables": "YU - RAK", "emoji": "❤️", "hint": "'YU' bo'g'inida lablarni cho'zib ayting."}
+      ]
+    },
+    {
+      "id": "maktab",
+      "name": "Maktab",
+      "emoji": "🎒",
+      "color": "#3b82f6",
+      "exercises": [
+        {"word": "MAKTAB", "syllables": "MAK - TAB", "emoji": "🏫", "hint": "'K' va 'T' tovushlarini aniq ayting."},
+        {"word": "KITOB", "syllables": "KI - TOB", "emoji": "📖", "hint": "'K' tovushini yumshoq, 'O' bilan ayting."},
+        {"word": "DAFTAR", "syllables": "DAF - TAR", "emoji": "📒", "hint": "'F' tovushini pastki lab bilan ayting."},
+        {"word": "QALAM", "syllables": "QA - LAM", "emoji": "✏️", "hint": "'Q' tovushini tomog'dan chiqaring."},
+        {"word": "RUCHKA", "syllables": "RUCH - KA", "emoji": "🖊️", "hint": "'CH' tovushini qisqa ayting."},
+        {"word": "O'QITUVCHI", "syllables": "O' - QI - TUV - CHI", "emoji": "👩‍🏫", "hint": "'O'' va 'Q' tovushlarini aniq ayting."},
+        {"word": "O'QUVCHI", "syllables": "O' - QUV - CHI", "emoji": "🧑‍🎓", "hint": "'QUV' bo'g'inida lablarni dumaloq qiling."},
+        {"word": "DOSKA", "syllables": "DOS - KA", "emoji": "📋", "hint": "'S' tovushini tiniq va ingichka ayting."},
+        {"word": "SUMKA", "syllables": "SUM - KA", "emoji": "🎒", "hint": "'M' tovushini lablarni yumib ayting."},
+        {"word": "HARF", "syllables": "HARF", "emoji": "🔤", "hint": "'H' tovushini iliq havo bilan ayting."}
+      ]
+    },
+    {
+      "id": "transport",
+      "name": "Transport",
+      "emoji": "🚗",
+      "color": "#f43f5e",
+      "exercises": [
+        {"word": "MASHINA", "syllables": "MA - SHI - NA", "emoji": "🚗", "hint": "'SH' tovushini har bir bo'g'inda yumshoq ayting."},
+        {"word": "AVTOBUS", "syllables": "AV - TO - BUS", "emoji": "🚌", "hint": "'AV' bo'g'inida 'V' tovushini tishlab ayting."},
+        {"word": "POYEZD", "syllables": "PO - YEZD", "emoji": "🚆", "hint": "'PO' bo'g'inida lablarni dumaloq qiling."},
+        {"word": "SAMOLYOT", "syllables": "SA - MO - LYOT", "emoji": "✈️", "hint": "'LYOT' bo'g'inida 'L' va 'Y' tovushlarini birlashtiring."},
+        {"word": "KEMA", "syllables": "KE - MA", "emoji": "🚢", "hint": "'K' tovushini yumshoq 'E' bilan ayting."},
+        {"word": "VELOSIPED", "syllables": "VE - LO - SI - PED", "emoji": "🚲", "hint": "'V' tovushini tishlab, lab bilan ayting."},
+        {"word": "MOTOTSIKL", "syllables": "MO - TO - TSIKL", "emoji": "🏍️", "hint": "'TS' tovushlarini birga, qisqa ayting."},
+        {"word": "TAXI", "syllables": "TA - XI", "emoji": "🚕", "hint": "'X' tovushini tomog'dan havo bilan ayting."},
+        {"word": "TRAKTOR", "syllables": "TRAK - TOR", "emoji": "🚜", "hint": "'TR' tovushlarini bir nafasda ayting."},
+        {"word": "KAMYON", "syllables": "KAM - YON", "emoji": "🚚", "hint": "'M' va 'Y' tovushlarini aniq ayting."}
+      ]
+    },
+    {
+      "id": "ranglar",
+      "name": "Ranglar",
+      "emoji": "🎨",
+      "color": "#f59e0b",
+      "exercises": [
+        {"word": "QIZIL", "syllables": "QI - ZIL", "emoji": "🔴", "hint": "'Q' va 'Z' tovushlarini aniq ayting."},
+        {"word": "SARIQ", "syllables": "SA - RIQ", "emoji": "🟡", "hint": "Oxiridagi 'Q' tovushini aniq ayting."},
+        {"word": "YASHIL", "syllables": "YA - SHIL", "emoji": "🟢", "hint": "'SH' tovushini cho'zib ayting."},
+        {"word": "KO'K", "syllables": "KO'K", "emoji": "🔵", "hint": "'O'' tovushida lablarni dumaloq qiling."},
+        {"word": "OQ", "syllables": "OQ", "emoji": "⚪", "hint": "Qisqa so'z: 'O' va 'Q' tovushlarini aniq ayting."},
+        {"word": "QORA", "syllables": "QO - RA", "emoji": "⚫", "hint": "'QO' bo'g'inida lablarni dumaloq qiling."},
+        {"word": "JIGARRANG", "syllables": "JI - GAR - RANG", "emoji": "🟤", "hint": "'J' tovushini yumshoq ayting."},
+        {"word": "PUSHTI", "syllables": "PUSH - TI", "emoji": "🌷", "hint": "'SH' tovushini yumshoq va cho'zib ayting."},
+        {"word": "MOVIY", "syllables": "MO - VIY", "emoji": "🔷", "hint": "'MO' bo'g'inida lablarni dumaloq qiling."},
+        {"word": "BINAFSHA", "syllables": "BI - NAF - SHA", "emoji": "💜", "hint": "'SH' tovushini oxirida yumshoq ayting."}
+      ]
+    },
+    {
+      "id": "raqamlar-shakllar",
+      "name": "Raqamlar va shakllar",
+      "emoji": "🔢",
+      "color": "#10b981",
+      "exercises": [
+        {"word": "BIR", "syllables": "BIR", "emoji": "1️⃣", "hint": "'B' tovushini lablarni yumib ayting."},
+        {"word": "IKKI", "syllables": "IK - KI", "emoji": "2️⃣", "hint": "Ikkita 'K' tovushini aniq ayting."},
+        {"word": "UCH", "syllables": "UCH", "emoji": "3️⃣", "hint": "'CH' tovushini qisqa va aniq ayting."},
+        {"word": "TO'RT", "syllables": "TO'RT", "emoji": "4️⃣", "hint": "'R' tovushini tebratib, 'T' bilan tugating."},
+        {"word": "BESH", "syllables": "BESH", "emoji": "5️⃣", "hint": "'SH' tovushini cho'zib ayting."},
+        {"word": "OLTI", "syllables": "OL - TI", "emoji": "6️⃣", "hint": "'L' va 'T' tovushlarini tiniq ayting."},
+        {"word": "YETTI", "syllables": "YET - TI", "emoji": "7️⃣", "hint": "'TT' tovushlarini qisqa ayting."},
+        {"word": "SAKKIZ", "syllables": "SAK - KIZ", "emoji": "8️⃣", "hint": "Ikkita 'K' va 'Z' tovushlarini aniq ayting."},
+        {"word": "TO'QQIZ", "syllables": "TO'Q - QIZ", "emoji": "9️⃣", "hint": "Ikkita 'Q' tovushini aniq ayting."},
+        {"word": "O'N", "syllables": "O'N", "emoji": "🔟", "hint": "'O'' tovushida lablarni dumaloq qiling."},
+        {"word": "DOIRE", "syllables": "DO - I - RE", "emoji": "⭕", "hint": "'DO' bo'g'inida 'O' tovushini yumaloq qiling."},
+        {"word": "UCHBURCHAK", "syllables": "UCH - BUR - CHAK", "emoji": "🔺", "hint": "'CH' tovushlarini aniq ayting."},
+        {"word": "KVADRAT", "syllables": "KVAD - RAT", "emoji": "🟥", "hint": "'KV' tovushlarini birga ayting."}
+      ]
+    }
+  ]
+}
